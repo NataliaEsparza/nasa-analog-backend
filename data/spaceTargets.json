@@ -1,0 +1,278 @@
+[
+  {
+    "id": "moon-marius-hills",
+    "name": "Tubos de Lava de Marius Hills",
+    "celestialBody": "Luna",
+    "coordinates": "14.1° N, 56.8° W",
+    "missionObjective": "Validar rovers exploradores autónomos, mapeo LiDAR sin GPS y hábitats subterráneos protegidos contra radiación cósmica.",
+    "requiredGeology": "basaltic-volcanic",
+    "requiresCaves": true,
+    "rawSpecs": {
+      "tempRange": "-170 °C a +110 °C (superficie) / -20 °C estable (interior)",
+      "solarIrradiance": "5.8 kWh/m²/día (ciclo diurno lunar)",
+      "atmosphere": "Vacío ultra-alto (10⁻¹² torr)",
+      "terrain": "Domos volcánicos basálticos y claraboyas de colapso"
+    },
+    "profile": {
+      "thermal": 75,
+      "radiation": 85,
+      "aridity": 100,
+      "topography": 72,
+      "geology": 98,
+      "subsurface": 100
+    }
+  },
+  {
+    "id": "moon-shackleton",
+    "name": "Cráter Shackleton (Polo Sur Lunar)",
+    "celestialBody": "Luna",
+    "coordinates": "89.9° S, 0.0° E",
+    "missionObjective": "Ensayar operaciones Artemis de extracción de hielo de agua en sombras permanentes y generación solar continua en el borde.",
+    "requiredGeology": "anorthosite-regolith",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-230 °C (fondo en sombra) a -50 °C (borde iluminado)",
+      "solarIrradiance": "6.4 kWh/m²/día (iluminación rasante casi permanente)",
+      "atmosphere": "Vacío ultra-alto",
+      "terrain": "Pendientes pronunciadas de cráter polar con regolito anortosítico"
+    },
+    "profile": {
+      "thermal": 98,
+      "radiation": 90,
+      "aridity": 100,
+      "topography": 88,
+      "geology": 95,
+      "subsurface": 20
+    }
+  },
+  {
+    "id": "moon-aristarchus",
+    "name": "Meseta Volcánica de Aristarco",
+    "celestialBody": "Luna",
+    "coordinates": "23.7° N, 47.4° W",
+    "missionObjective": "Probar prospección espectral ISRU de depósitos piroclásticos ricos en hierro, titanio y vidrios volcánicos para producción de oxígeno.",
+    "requiredGeology": "basaltic-volcanic",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-165 °C a +115 °C",
+      "solarIrradiance": "6.0 kWh/m²/día",
+      "atmosphere": "Vacío ultra-alto",
+      "terrain": "Meseta elevada con mantos piroclásticos y canales sinuosos (Vallis Schröteri)"
+    },
+    "profile": {
+      "thermal": 78,
+      "radiation": 88,
+      "aridity": 100,
+      "topography": 75,
+      "geology": 96,
+      "subsurface": 30
+    }
+  },
+  {
+    "id": "moon-tycho",
+    "name": "Cráter Tycho (Tierras Altas del Sur)",
+    "celestialBody": "Luna",
+    "coordinates": "43.3° S, 11.2° W",
+    "missionObjective": "Evaluar movilidad de rovers pesados sobre eyecta rocosa joven, bloques fundidos por impacto y laderas escarpadas.",
+    "requiredGeology": "anorthosite-regolith",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-180 °C a +95 °C",
+      "solarIrradiance": "5.1 kWh/m²/día",
+      "atmosphere": "Vacío ultra-alto",
+      "terrain": "Pico central escarpado y campos de rocas fundidas por impacto"
+    },
+    "profile": {
+      "thermal": 84,
+      "radiation": 78,
+      "aridity": 100,
+      "topography": 92,
+      "geology": 94,
+      "subsurface": 15
+    }
+  },
+  {
+    "id": "moon-mare-tranquillitatis",
+    "name": "Fosa de Mare Tranquillitatis",
+    "celestialBody": "Luna",
+    "coordinates": "8.3° N, 33.2° E",
+    "missionObjective": "Simular descenso vertical por cabrestante en claraboyas lunares y despliegue de estaciones base térmicamente estables.",
+    "requiredGeology": "basaltic-volcanic",
+    "requiresCaves": true,
+    "rawSpecs": {
+      "tempRange": "-160 °C (exterior) / +17 °C constante (caverna profunda)",
+      "solarIrradiance": "6.1 kWh/m²/día",
+      "atmosphere": "Vacío ultra-alto",
+      "terrain": "Llanura basáltica plana interrumpida por pozo vertical de 100 m"
+    },
+    "profile": {
+      "thermal": 70,
+      "radiation": 86,
+      "aridity": 100,
+      "topography": 45,
+      "geology": 97,
+      "subsurface": 98
+    }
+  },
+  {
+    "id": "moon-cabeus",
+    "name": "Cráter Cabeus (Volátiles Polares)",
+    "celestialBody": "Luna",
+    "coordinates": "84.9° S, 35.5° W",
+    "missionObjective": "Validar taladros criogénicos profundos y espectrómetros de masas para detección de agua, amoníaco y compuestos volátiles.",
+    "requiredGeology": "permafrost-regolith",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-225 °C a -110 °C",
+      "solarIrradiance": "2.4 kWh/m²/día (baja insolación polar)",
+      "atmosphere": "Vacío ultra-alto con exosfera transitoria",
+      "terrain": "Cuenca polar fría con regolito cementado por hielo"
+    },
+    "profile": {
+      "thermal": 96,
+      "radiation": 40,
+      "aridity": 98,
+      "topography": 68,
+      "geology": 92,
+      "subsurface": 20
+    }
+  },
+  {
+    "id": "mars-jezero",
+    "name": "Cráter Jezero (Delta Antiguo)",
+    "celestialBody": "Marte",
+    "coordinates": "18.38° N, 77.58° E",
+    "missionObjective": "Calibrar espectrómetros Raman/LIBS, perforación de testigos sedimentarios y búsqueda de biofirmas en arcillas y carbonatos.",
+    "requiredGeology": "sedimentary-evaporite",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-85 °C a -10 °C",
+      "solarIrradiance": "4.3 kWh/m²/día",
+      "atmosphere": "6.5 mbar (95 % CO₂)",
+      "terrain": "Abanico deltaico estratificado con arcillas esmectitas y sulfatos"
+    },
+    "profile": {
+      "thermal": 82,
+      "radiation": 68,
+      "aridity": 96,
+      "topography": 55,
+      "geology": 96,
+      "subsurface": 15
+    }
+  },
+  {
+    "id": "mars-arsia-mons",
+    "name": "Claraboyas de Arsia Mons",
+    "celestialBody": "Marte",
+    "coordinates": "8.35° S, 120.09° W",
+    "missionObjective": "Probar sistemas robóticos de exploración espeleológica marciana para búsqueda de vida protegida de la radiación UV.",
+    "requiredGeology": "basaltic-volcanic",
+    "requiresCaves": true,
+    "rawSpecs": {
+      "tempRange": "-95 °C a -20 °C",
+      "solarIrradiance": "4.6 kWh/m²/día",
+      "atmosphere": "3.2 mbar (alta altitud volcánica)",
+      "terrain": "Flanco volcánico en escudo con cadenas de pozos de colapso"
+    },
+    "profile": {
+      "thermal": 86,
+      "radiation": 74,
+      "aridity": 95,
+      "topography": 78,
+      "geology": 95,
+      "subsurface": 100
+    }
+  },
+  {
+    "id": "mars-arcadia-planitia",
+    "name": "Arcadia Planitia (Glaciares Enterrados)",
+    "celestialBody": "Marte",
+    "coordinates": "46.7° N, 192.0° E",
+    "missionObjective": "Ensayar radares de penetración terrestre (GPR) y extracción de hielo subsuperficial somero para soporte vital tripulado.",
+    "requiredGeology": "permafrost-regolith",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-105 °C a -25 °C",
+      "solarIrradiance": "3.4 kWh/m²/día",
+      "atmosphere": "7.5 mbar (CO₂)",
+      "terrain": "Llanura lisa de latitudes medias con hielo bajo capa de regolito"
+    },
+    "profile": {
+      "thermal": 92,
+      "radiation": 52,
+      "aridity": 94,
+      "topography": 25,
+      "geology": 96,
+      "subsurface": 20
+    }
+  },
+  {
+    "id": "mars-valles-marineris",
+    "name": "Candor Chasma (Valles Marineris)",
+    "celestialBody": "Marte",
+    "coordinates": "6.5° S, 70.9° W",
+    "missionObjective": "Validar drones autónomos de reconocimiento en cañones profundos y análisis de depósitos estratificados de sulfatos.",
+    "requiredGeology": "sedimentary-evaporite",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-80 °C a +5 °C (fondo de cañón)",
+      "solarIrradiance": "4.7 kWh/m²/día",
+      "atmosphere": "8.5 mbar (mayor presión en depresión)",
+      "terrain": "Cañón tectónico extremo con mesas estratificadas y deslizamientos"
+    },
+    "profile": {
+      "thermal": 76,
+      "radiation": 72,
+      "aridity": 97,
+      "topography": 95,
+      "geology": 93,
+      "subsurface": 25
+    }
+  },
+  {
+    "id": "mars-olympus-mons",
+    "name": "Caldera y Flancos de Olympus Mons",
+    "celestialBody": "Marte",
+    "coordinates": "18.65° N, 226.2° E",
+    "missionObjective": "Evaluar vehículos todo terreno en coladas basálticas de gran altitud y sensores atmosféricos en condiciones de baja presión.",
+    "requiredGeology": "basaltic-volcanic",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-90 °C a -15 °C",
+      "solarIrradiance": "4.9 kWh/m²/día",
+      "atmosphere": "0.8 mbar (cima volcánica)",
+      "terrain": "Escudo basáltico monumental con escarpes perimetrales y calderas"
+    },
+    "profile": {
+      "thermal": 85,
+      "radiation": 78,
+      "aridity": 98,
+      "topography": 84,
+      "geology": 97,
+      "subsurface": 35
+    }
+  },
+  {
+    "id": "mars-gale-crater",
+    "name": "Monte Sharp — Cráter Gale",
+    "celestialBody": "Marte",
+    "coordinates": "5.4° S, 137.8° E",
+    "missionObjective": "Simular travesías de larga duración ascendiendo estratos lacustres de lutitas, arcillas y vetas de sulfato de calcio.",
+    "requiredGeology": "sedimentary-evaporite",
+    "requiresCaves": false,
+    "rawSpecs": {
+      "tempRange": "-88 °C a -5 °C",
+      "solarIrradiance": "4.5 kWh/m²/día",
+      "atmosphere": "7.2 mbar (CO₂)",
+      "terrain": "Montaña sedimentaria estratificada rodeada de dunas basálticas oscuras"
+    },
+    "profile": {
+      "thermal": 80,
+      "radiation": 70,
+      "aridity": 96,
+      "topography": 74,
+      "geology": 95,
+      "subsurface": 15
+    }
+  }
+]

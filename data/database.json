@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-11-15T23:44:57.291Z",
+  "users": [
+    {
+      "id": "user-demo-1",
+      "name": "Investigador invitado",
+      "email": "demo@terratwin.space",
+      "password": "demo",
+      "institution": "Laboratorio de Exploración Planetaria"
+    },
+    {
+      "id": "user-1794622206911",
+      "name": "Natalia Esparza",
+      "email": "chicademonio09@gmail.com",
+      "password": "12345",
+      "institution": "Universidad Politécnica de Durango"
+    }
+  ],
+  "discoveries": [
+    {
+      "id": "db-1794786297271",
+      "name": "Wood Buffalo, Alberta, Canadá",
+      "country": "Alberta, Canadá · Altitud: 430 m · Pendiente: 0.4°",
+      "category": "custom",
+      "isCustom": true,
+      "isWaterBody": false,
+      "elevation": 430,
+      "slopeDegrees": 0.4,
+      "lat": 57.42272,
+      "lon": -110.60505,
+      "geologyType": "permafrost-regolith",
+      "hasCaves": false,
+      "slopeIndex": 2,
+      "logisticViability": 84,
+      "highlights": "Ubicación exacta en Wood Buffalo, Alberta, Canadá (57.4227°, -110.6051°). Altitud: 430 m s.n.m. · Pendiente: 0.4° · Clima NASA POWER: -47.8 °C a 35.91 °C, 3.06 kWh/m²/día.",
+      "logisticNotes": "Acceso continental a 430 m s.n.m. con pendiente media de 0.4° para despliegue de instrumentos.",
+      "climateData": {
+        "tMin": -47.8,
+        "tMax": 35.91,
+        "solar": 3.06,
+        "precip": 1.54,
+        "source": "NASA POWER Satelital (en vivo)"
+      },
+      "scores": {
+        "planetarySimilarity": 39.3,
+        "logisticViability": 84,
+        "missionReadinessScore": 54.9
+      },
+      "critique": {
+        "verdict": {
+          "status": "low",
+          "title": "No funciona como análogo principal (39.3% de similitud real)",
+          "summary": "Ninguno de los 4 criterios activos de Wood Buffalo, Alberta, Canadá alcanza el umbral mínimo (≥ 65%) frente a Tubos de Lava de Marius Hills."
+        },
+        "dimensionComparisons": [
+          {
+            "key": "thermal",
+            "dimension": "Frío extremo (Régimen térmico)",
+            "earthMetric": "-47.8 °C a 35.91 °C (ΔT 83.7 °C)",
+            "targetMetric": "-170 °C a +110 °C (superficie) / -20 °C estable (interior)",
+            "earthScore": 39,
+            "targetScore": 95,
+            "matchPct": 44,
+            "userWeight": 100,
+            "weightedContribution": 11.9,
+            "status": "weak",
+            "detail": "En Wood Buffalo, Alberta, Canadá, la temperatura oscila entre -47.8 °C y 35.91 °C (diferencia de 122.2 °C en mínima frente a -170 °C en Luna), lejos del frío extremo real de Tubos de Lava de Marius Hills (-170 °C a +110 °C (superficie) / -20 °C estable (interior)); exige cámaras térmicas criogénicas complementarias."
+          },
+          {
+            "key": "radiation",
+            "dimension": "Luz solar (Irradiancia)",
+            "earthMetric": "3.06 kWh/m²/día",
+            "targetMetric": "5.8 kWh/m²/día (ciclo diurno lunar)",
+            "earthScore": 26,
+            "targetScore": 72,
+            "matchPct": 54,
+            "userWeight": 0,
+            "weightedContribution": 0,
+            "status": "excluded",
+            "detail": "La disponibilidad solar en Wood Buffalo, Alberta, Canadá (3.06 kWh/m²/día) diverge del régimen lumínico de Tubos de Lava de Marius Hills (5.8 kWh/m²/día (ciclo diurno lunar)) (diferencia de 2.74 kWh/m²/día frente a 5.8 kWh/m²/día en Tubos de Lava de Marius Hills), alterando las pruebas de generación fotovoltaica."
+          },
+          {
+            "key": "aridity",
+            "dimension": "Sequedad del terreno",
+            "earthMetric": "1.54 mm/día (~562 mm/año)",
+            "targetMetric": "0.00 mm/día (Sin lluvia líquida · Luna)",
+            "earthScore": 49,
+            "targetScore": 100,
+            "matchPct": 49,
+            "userWeight": 71,
+            "weightedContribution": 9.4,
+            "status": "moderate",
+            "detail": "La precipitación medida en Wood Buffalo, Alberta, Canadá (1.54 mm/día, ~562 mm/año) introduce humedad y erosión hídrica inexistentes en Luna (0.00 mm/día)."
+          },
+          {
+            "key": "topography",
+            "dimension": "Relieve e inclinación",
+            "earthMetric": "Altitud 430 m s.n.m. · Pendiente 0.4°",
+            "targetMetric": "Domos volcánicos basálticos y claraboyas de colapso",
+            "earthScore": 2,
+            "targetScore": 72,
+            "matchPct": 30,
+            "userWeight": 100,
+            "weightedContribution": 8.1,
+            "status": "weak",
+            "detail": "El relieve medido en Wood Buffalo, Alberta, Canadá (Altitud 430 m s.n.m. · Pendiente 0.4°) difiere de la morfología real de Tubos de Lava de Marius Hills (Domos volcánicos basálticos y claraboyas de colapso), limitando la validación cinemática de suspensión y ascenso."
+          },
+          {
+            "key": "geology",
+            "dimension": "Tipo de roca y suelo",
+            "earthMetric": "Permafrost y regolito helado",
+            "targetMetric": "Basalto volcánico",
+            "earthScore": 35,
+            "targetScore": 98,
+            "matchPct": 37,
+            "userWeight": 100,
+            "weightedContribution": 10,
+            "status": "weak",
+            "detail": "El suelo de Wood Buffalo, Alberta, Canadá (Permafrost y regolito helado) difiere de la roca predominante en Tubos de Lava de Marius Hills (Basalto volcánico); requiere emplear simulantes de regolito en laboratorio."
+          },
+          {
+            "key": "subsurface",
+            "dimension": "Cuevas y refugios",
+            "earthMetric": "Superficie abierta sin cuevas",
+            "targetMetric": "Requiere tubos de lava / claraboyas",
+            "earthScore": 10,
+            "targetScore": 100,
+            "matchPct": 10,
+            "userWeight": 0,
+            "weightedContribution": 0,
+            "status": "excluded",
+            "detail": "Wood Buffalo, Alberta, Canadá carece de cavidades o tubos de lava naturales para simular el descenso y exploración subterránea requeridos en Tubos de Lava de Marius Hills."
+          }
+        ],
+        "strongAnalogies": [],
+        "analogyGaps": [
+          {
+            "dimension": "Relieve e inclinación",
+            "matchPct": 30,
+            "userWeight": 100,
+            "detail": "El relieve medido en Wood Buffalo, Alberta, Canadá (Altitud 430 m s.n.m. · Pendiente 0.4°) difiere de la morfología real de Tubos de Lava de Marius Hills (Domos volcánicos basálticos y claraboyas de colapso), limitando la validación cinemática de suspensión y ascenso. [Criterio usuario: 100% · Aporte real: +8.1%]"
+          },
+          {
+            "dimension": "Tipo de roca y suelo",
+            "matchPct": 37,
+            "userWeight": 100,
+            "detail": "El suelo de Wood Buffalo, Alberta, Canadá (Permafrost y regolito helado) difiere de la roca predominante en Tubos de Lava de Marius Hills (Basalto volcánico); requiere emplear simulantes de regolito en laboratorio. [Criterio usuario: 100% · Aporte real: +10%]"
+          },
+          {
+            "dimension": "Frío extremo (Régimen térmico)",
+            "matchPct": 44,
+            "userWeight": 100,
+            "detail": "En Wood Buffalo, Alberta, Canadá, la temperatura oscila entre -47.8 °C y 35.91 °C (diferencia de 122.2 °C en mínima frente a -170 °C en Luna), lejos del frío extremo real de Tubos de Lava de Marius Hills (-170 °C a +110 °C (superficie) / -20 °C estable (interior)); exige cámaras térmicas criogénicas complementarias. [Criterio usuario: 100% · Aporte real: +11.9%]"
+          },
+          {
+            "dimension": "Sequedad del terreno",
+            "matchPct": 49,
+            "userWeight": 71,
+            "detail": "La precipitación medida en Wood Buffalo, Alberta, Canadá (1.54 mm/día, ~562 mm/año) introduce humedad y erosión hídrica inexistentes en Luna (0.00 mm/día). [Criterio usuario: 71% · Aporte real: +9.4%]"
+          }
+        ],
+        "planetaryLimitations": [
+          "Gravedad terrestre en Wood Buffalo, Alberta, Canadá (9.81 m/s² · 1 g) frente a gravedad lunar en Tubos de Lava de Marius Hills (1.62 m/s² · 1/6 g): altera en un 83.5% el peso efectivo de rovers, el anclaje de taladros y la mecánica del regolito.",
+          "Presión atmosférica en Wood Buffalo, Alberta, Canadá (~962.6 mbar a 430 m s.n.m.) frente al vacío ultra-alto de Tubos de Lava de Marius Hills (Vacío ultra-alto (10⁻¹² torr)): en la Tierra existe convección térmica y resistencia aerodinámica ausentes en la Luna.",
+          "Exposición ambiental: en Wood Buffalo, Alberta, Canadá la atmósfera y magnetosfera filtran rayos cósmicos y viento solar, mientras que en Tubos de Lava de Marius Hills el regolito sufre carga electrostática y radiación UV/ionizante directa."
+        ],
+        "validationProtocols": [
+          "Navegación autónoma en Wood Buffalo, Alberta, Canadá (Altitud 430 m s.n.m. · Pendiente 0.4°): pruebas de odometría visual (VO) y evasión de obstáculos alineadas con el objetivo de Tubos de Lava de Marius Hills.",
+          "Instrumentación y muestreo sobre Permafrost y regolito helado en Wood Buffalo, Alberta, Canadá: calibración de espectrómetros Raman/LIBS y ensayos de perforación/ISRU frente a Basalto volcánico.",
+          "Balance energético y térmico: validación de ciclos fotovoltaicos a 3.06 kWh/m²/día y compensación en cámara térmica para cubrir la brecha desde -47.8 °C hasta -170 °C a +110 °C (superficie) / -20 °C estable (interior)."
+        ]
+      },
+      "radarComparison": {
+        "labels": [
+          "Frío extremo",
+          "Luz solar",
+          "Sequedad",
+          "Relieve",
+          "Tipo de roca",
+          "Cuevas"
+        ],
+        "targetValues": [
+          95,
+          72,
+          100,
+          72,
+          98,
+          100
+        ],
+        "earthValues": [
+          39,
+          26,
+          49,
+          2,
+          35,
+          10
+        ]
+      },
+      "userId": "user-demo-1",
+      "savedAt": "15 nov 2026",
+      "matchedTargetName": "Tubos de Lava de Marius Hills",
+      "authorName": "Investigador invitado",
+      "authorInstitution": "Laboratorio de Exploración Planetaria"
+    },
+    {
+      "id": "db-1794752201698",
+      "name": "Campo Verde, Durango, México",
+      "country": "Durango, México · Altitud: 1975 m · Pendiente: 0.1°",
+      "category": "custom",
+      "isCustom": true,
+      "isWaterBody": false,
+      "elevation": 1975,
+      "slopeDegrees": 0.1,
+      "lat": 24.90629,
+      "lon": -105.02619,
+      "geologyType": "basaltic-volcanic",
+      "hasCaves": true,
+      "slopeIndex": 10,
+      "logisticViability": 84,
+      "highlights": "Ubicación exacta en Campo Verde, Durango, México (24.9063°, -105.0262°). Altitud aproximada: 1975 m s.n.m. · Pendiente media: 0.1°.",
+      "logisticNotes": "Ubicación accesible para estudios de campo y validación de instrumentos.",
+      "climateData": {
+        "tMin": -9.53,
+        "tMax": 36.86,
+        "solar": 5.87,
+        "precip": 1.35,
+        "source": "NASA POWER Satelital (en vivo)"
+      },
+      "scores": {
+        "planetarySimilarity": 80,
+        "logisticViability": 84,
+        "missionReadinessScore": 81.4
+      },
+      "critique": {
+        "strongAnalogies": [
+          {
+            "dimension": "Tipo de roca y suelo",
+            "matchPct": 100,
+            "detail": "La mineralogía coincide para validar taladros rotativos, espectrómetros Raman/LIBS y procesos ISRU."
+          },
+          {
+            "dimension": "Cuevas y refugios",
+            "matchPct": 100,
+            "detail": "Posee cavidades o tubos volcánicos reales para ensayar exploración espeleológica robótica y blindaje contra radiación."
+          },
+          {
+            "dimension": "Luz y energía solar",
+            "matchPct": 85,
+            "detail": "La irradiancia solar (5.87 kWh/m²/día) es óptima para calibrar paneles fotovoltaicos y balances energéticos."
+          }
+        ],
+        "analogyGaps": [
+          {
+            "dimension": "Relieve e inclinación",
+            "matchPct": 38,
+            "detail": "La rugosidad del terreno difiere de la morfología real de Tubos de Lava de Marius Hills (Domos volcánicos basálticos y claraboyas de colapso)."
+          },
+          {
+            "dimension": "Sequedad del terreno",
+            "matchPct": 55,
+            "detail": "Presenta mayor precipitación (1.35 mm/día) que el entorno hiperárido de Luna."
+          },
+          {
+            "dimension": "Frío extremo",
+            "matchPct": 81,
+            "detail": "No alcanza el frío extremo de Tubos de Lava de Marius Hills (-170 °C a +110 °C (superficie) / -20 °C estable (interior)), por lo que requiere cámaras criogénicas complementarias."
+          }
+        ],
+        "planetaryLimitations": [
+          "Gravedad reducida (1/6 g): altera la mecánica de excavación, el anclaje de taladros y la tracción de rovers.",
+          "Vacío ultra-alto (10⁻¹² torr): inexistencia de convección atmosférica y sublimación inmediata de volátiles expuestos.",
+          "Regolito abrasivo cargado electrostáticamente por viento solar y radiación UV sin filtro."
+        ],
+        "validationProtocols": [
+          "Despliegue de rovers con tethering y mapeo LiDAR 3D autónomo sin señal GNSS en tubos volcánicos.",
+          "Calibración de espectrómetros de composición mineral y ensayos de extracción ISRU sobre basaltic-volcanic.",
+          "Validación de ciclos de carga/descarga térmica y gestión de energía solar (5.87 kWh/m²/día)."
+        ]
+      },
+      "radarComparison": {
+        "labels": [
+          "Frío extremo",
+          "Luz solar",
+          "Sequedad",
+          "Relieve",
+          "Tipo de roca",
+          "Cuevas"
+        ],
+        "targetValues": [
+          75,
+          85,
+          100,
+          72,
+          98,
+          100
+        ],
+        "earthValues": [
+          56,
+          70,
+          55,
+          10,
+          98,
+          100
+        ]
+      },
+      "userId": "user-1794622206911",
+      "savedAt": "15 nov 2026",
+      "matchedTargetName": "Tubos de Lava de Marius Hills",
+      "authorName": "Natalia Esparza",
+      "authorInstitution": "Universidad Politécnica de Durango"
+    }
+  ]
+}

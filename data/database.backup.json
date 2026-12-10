@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-11-15T20:48:06.157Z",
+  "users": [
+    {
+      "id": "user-demo-1",
+      "name": "Investigador invitado",
+      "email": "demo@terratwin.space",
+      "password": "demo",
+      "institution": "Laboratorio de Exploración Planetaria"
+    },
+    {
+      "id": "user-1794622206911",
+      "name": "Natalia Esparza",
+      "email": "chicademonio09@gmail.com",
+      "password": "12345",
+      "institution": "Universidad Politécnica de Durango"
+    }
+  ],
+  "discoveries": [
+    {
+      "id": "db-1794752201698",
+      "name": "Campo Verde, Durango, México",
+      "country": "Durango, México · Altitud: 1975 m · Pendiente: 0.1°",
+      "category": "custom",
+      "isCustom": true,
+      "isWaterBody": false,
+      "elevation": 1975,
+      "slopeDegrees": 0.1,
+      "lat": 24.90629,
+      "lon": -105.02619,
+      "geologyType": "basaltic-volcanic",
+      "hasCaves": true,
+      "slopeIndex": 10,
+      "logisticViability": 84,
+      "highlights": "Ubicación exacta en Campo Verde, Durango, México (24.9063°, -105.0262°). Altitud aproximada: 1975 m s.n.m. · Pendiente media: 0.1°.",
+      "logisticNotes": "Ubicación accesible para estudios de campo y validación de instrumentos.",
+      "climateData": {
+        "tMin": -9.53,
+        "tMax": 36.86,
+        "solar": 5.87,
+        "precip": 1.35,
+        "source": "NASA POWER Satelital (en vivo)"
+      },
+      "scores": {
+        "planetarySimilarity": 80,
+        "logisticViability": 84,
+        "missionReadinessScore": 81.4
+      },
+      "critique": {
+        "strongAnalogies": [
+          {
+            "dimension": "Tipo de roca y suelo",
+            "matchPct": 100,
+            "detail": "La mineralogía coincide para validar taladros rotativos, espectrómetros Raman/LIBS y procesos ISRU."
+          },
+          {
+            "dimension": "Cuevas y refugios",
+            "matchPct": 100,
+            "detail": "Posee cavidades o tubos volcánicos reales para ensayar exploración espeleológica robótica y blindaje contra radiación."
+          },
+          {
+            "dimension": "Luz y energía solar",
+            "matchPct": 85,
+            "detail": "La irradiancia solar (5.87 kWh/m²/día) es óptima para calibrar paneles fotovoltaicos y balances energéticos."
+          }
+        ],
+        "analogyGaps": [
+          {
+            "dimension": "Relieve e inclinación",
+            "matchPct": 38,
+            "detail": "La rugosidad del terreno difiere de la morfología real de Tubos de Lava de Marius Hills (Domos volcánicos basálticos y claraboyas de colapso)."
+          },
+          {
+            "dimension": "Sequedad del terreno",
+            "matchPct": 55,
+            "detail": "Presenta mayor precipitación (1.35 mm/día) que el entorno hiperárido de Luna."
+          },
+          {
+            "dimension": "Frío extremo",
+            "matchPct": 81,
+            "detail": "No alcanza el frío extremo de Tubos de Lava de Marius Hills (-170 °C a +110 °C (superficie) / -20 °C estable (interior)), por lo que requiere cámaras criogénicas complementarias."
+          }
+        ],
+        "planetaryLimitations": [
+          "Gravedad reducida (1/6 g): altera la mecánica de excavación, el anclaje de taladros y la tracción de rovers.",
+          "Vacío ultra-alto (10⁻¹² torr): inexistencia de convección atmosférica y sublimación inmediata de volátiles expuestos.",
+          "Regolito abrasivo cargado electrostáticamente por viento solar y radiación UV sin filtro."
+        ],
+        "validationProtocols": [
+          "Despliegue de rovers con tethering y mapeo LiDAR 3D autónomo sin señal GNSS en tubos volcánicos.",
+          "Calibración de espectrómetros de composición mineral y ensayos de extracción ISRU sobre basaltic-volcanic.",
+          "Validación de ciclos de carga/descarga térmica y gestión de energía solar (5.87 kWh/m²/día)."
+        ]
+      },
+      "radarComparison": {
+        "labels": [
+          "Frío extremo",
+          "Luz solar",
+          "Sequedad",
+          "Relieve",
+          "Tipo de roca",
+          "Cuevas"
+        ],
+        "targetValues": [
+          75,
+          85,
+          100,
+          72,
+          98,
+          100
+        ],
+        "earthValues": [
+          56,
+          70,
+          55,
+          10,
+          98,
+          100
+        ]
+      },
+      "userId": "user-1794622206911",
+      "savedAt": "15 nov 2026",
+      "matchedTargetName": "Tubos de Lava de Marius Hills",
+      "authorName": "Natalia Esparza",
+      "authorInstitution": "Universidad Politécnica de Durango"
+    }
+  ]
+}
